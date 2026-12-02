@@ -4,6 +4,10 @@ A Dynamic Island for macOS. A small glass pill floats at the top of the screen, 
 
 Runs on Electron, so it is a normal `.app` with its own bundle id, native vibrancy behind the glass, and no Dock icon.
 
+![The expanded Islet card, showing the current track, a scrubber, synced lyrics, and the file shelf](docs/islet.png)
+
+<sub>Expanded island while a track is playing, captured from the running app at 2×.</sub>
+
 ## What it does
 
 - **Now playing** — track, artist, album art, and a scrubber, read from Music or Spotify.
